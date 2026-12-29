@@ -568,7 +568,7 @@ export default function Home() {
           </p>
 
           <a
-            href="mailto:hello@flowai.com"
+            href="/demo"
             style={{
               display: "inline-block",
               padding: "16px 28px",
